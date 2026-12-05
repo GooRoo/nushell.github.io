@@ -35,7 +35,7 @@ The module can be created by any of the three methods described in [Modules](mod
 - "inline" modules (used in this example)
 - file
 - directory
-  :::
+:::
 
 To create the overlay, call [`overlay use`](/commands/docs/overlay_use.md):
 

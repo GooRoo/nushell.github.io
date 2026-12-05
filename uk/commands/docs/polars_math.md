@@ -98,15 +98,13 @@ Specify arguments for select functions. See description for more information.
 
 This is an incomplete implementation of the available functions listed here: https://docs.pola.rs/api/python/stable/reference/expressions/computation.html.
 
-        ```
-            The following functions are currently available:
-            - abs
-            - cos
-            - dot <expression>
-            - exp
-            - log <base; default e>
-            - log1p
-            - sign
-            - sin
-            - sqrt
-        ```
+        The following functions are currently available:
+        - abs
+        - cos
+        - dot <expression>
+        - exp
+        - log <base; default e>
+        - log1p
+        - sign
+        - sin
+        - sqrt

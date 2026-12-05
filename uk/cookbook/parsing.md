@@ -46,7 +46,7 @@ The `str replace` is needed here because one of the column headers has a space i
 
 ### Using `from ssv`
 
-Also the builtin `from` data parser for `ssv` (_s_pace _s_eparated _v_alues) can be used:
+Also the builtin `from` data parser for `ssv` (_&#x73;_&#x70;ace _&#x73;_&#x65;parated _&#x76;_&#x61;lues) can be used:
 
 ```nu
 df -h | str replace "Mounted on" Mounted_On | from ssv --aligned-columns --minimum-spaces 1
