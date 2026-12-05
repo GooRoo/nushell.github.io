@@ -27,11 +27,11 @@ It prints `foo` to stdout and `barbar` to stderr. The following table illustrate
 
 Redirection to a pipeline:
 
-| type     | command                                       | `$result` contents | printed to terminal |
-| -------- | --------------------------------------------- | ------------------ | ------------------- |
-| \\|     | `let result = nu demo.nu \\| str upcase`     | "FOO"              | "barbar"            |
-| e>\\|   | `let result = nu demo.nu e>\\| str upcase`   | "BARBAR"           | "foo"               |
-| o+e>\\| | `let result = nu demo.nu e+o>\\| str upcase` | "FOO\nBARBAR"      | nothing             |
+| type   | command                                     | `$result` contents | printed to terminal |
+| ------ | ------------------------------------------- | ------------------ | ------------------- |
+| \|     | `let result = nu demo.nu \| str upcase`     | "FOO"              | "barbar"            |
+| e>\|   | `let result = nu demo.nu e>\| str upcase`   | "BARBAR"           | "foo"               |
+| o+e>\| | `let result = nu demo.nu e+o>\| str upcase` | "FOO\nBARBAR"      | nothing             |
 
 Redirection to a file:
 
@@ -43,9 +43,9 @@ Redirection to a file:
 
 `complete` command:
 
-| type           | command                                        | `$result` contents                       |
-| -------------- | ---------------------------------------------- | ---------------------------------------- |
-| use `complete` | `let result = do { nu demo.nu } \\| complete` | record containing both stdout and stderr |
+| type           | command                                      | `$result` contents                       |
+| -------------- | -------------------------------------------- | ---------------------------------------- |
+| use `complete` | `let result = do { nu demo.nu } \| complete` | record containing both stdout and stderr |
 
 Note that `e>|` and `o+e>|` only work with external command, if you pipe internal commands' output through `e>|` and `o+e>|`, you will get an error:
 
