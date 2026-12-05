@@ -21,25 +21,25 @@ The [`describe`](/commands/docs/describe.md) command returns the type of a data 
 
 ## Types at a Glance
 
-| Type                                                     | Example                                                                   |
-| -------------------------------------------------------- | ------------------------------------------------------------------------- |
-| [Integers](#integers)                                    | `-65535`                                                                  |
-| [Floats (decimals)](#floats-decimals) | `9.9999`, `Infinity`                                                      |
-| [Strings](#text-strings)                                 | <code>"hole 18", 'hole 18', \`hole 18\`, hole18, r#'hole18'#</code>     |
-| [Booleans](#booleans)                                    | `true`                                                                    |
-| [Dates](#dates)                                          | `2000-01-01`                                                              |
-| [Durations](#durations)                                  | `2min + 12sec`                                                            |
-| [File-sizes](#file-sizes)                                | `64mb`                                                                    |
-| [Ranges](#ranges)                                        | `0..4`, `0..<5`, `0..`, `..4`                                             |
-| [Binary](#binary-data)                                   | `0x[FE FF]`                                                               |
-| [Lists](#lists)                                          | `[0 1 'two' 3]`                                                           |
-| [Records](#records)                                      | `{name:"Nushell", lang: "Rust"}`                                          |
-| [Tables](#tables)                                        | `[{x:12, y:15}, {x:8, y:9}]`, `[[x, y]; [12, 15], [8, 9]]`                |
-| [Closures](#closures)                                    | `{\\|e\\| $e + 1 \\| into string }`, `{ $in.name.0 \\| path exists }` |
-| [Cell-paths](#cell-paths)                                | `$.name.0`                                                                |
-| [Blocks](#blocks)                                        | `if true { print "hello!" }`, `loop { print "press ctrl-c to exit" }`     |
-| [Null (Nothing)](#nothing-null)       | `null`                                                                    |
-| [Any](#any)                                              | `let p: any = 5`                                                          |
+| Type                                                     | Example                                                               |
+| -------------------------------------------------------- | --------------------------------------------------------------------- |
+| [Integers](#integers)                                    | `-65535`                                                              |
+| [Floats (decimals)](#floats-decimals) | `9.9999`, `Infinity`                                                  |
+| [Strings](#text-strings)                                 | <code>"hole 18", 'hole 18', \`hole 18\`, hole18, r#'hole18'#</code> |
+| [Booleans](#booleans)                                    | `true`                                                                |
+| [Dates](#dates)                                          | `2000-01-01`                                                          |
+| [Durations](#durations)                                  | `2min + 12sec`                                                        |
+| [File-sizes](#file-sizes)                                | `64mb`                                                                |
+| [Ranges](#ranges)                                        | `0..4`, `0..<5`, `0..`, `..4`                                         |
+| [Binary](#binary-data)                                   | `0x[FE FF]`                                                           |
+| [Lists](#lists)                                          | `[0 1 'two' 3]`                                                       |
+| [Records](#records)                                      | `{name:"Nushell", lang: "Rust"}`                                      |
+| [Tables](#tables)                                        | `[{x:12, y:15}, {x:8, y:9}]`, `[[x, y]; [12, 15], [8, 9]]`            |
+| [Closures](#closures)                                    | `{\|e\| $e + 1 \| into string }`, `{ $in.name.0 \| path exists }`     |
+| [Cell-paths](#cell-paths)                                | `$.name.0`                                                            |
+| [Blocks](#blocks)                                        | `if true { print "hello!" }`, `loop { print "press ctrl-c to exit" }` |
+| [Null (Nothing)](#nothing-null)       | `null`                                                                |
+| [Any](#any)                                              | `let p: any = 5`                                                      |
 
 ## Basic Data Types
 
@@ -248,7 +248,7 @@ let cp = $.2
 | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **_Description:_**    | An anonymous function, often called a lambda function, which accepts parameters and _closes over_ (i.e., uses) variables from outside its scope |
 | **_Annotation:_**     | `closure`                                                                                                                                                                                          |
-| **_Literal Syntax:_** | `{\\|args\\| expressions }`                                                                                                                                                                      |
+| **_Literal Syntax:_** | `{\|args\| expressions }`                                                                                                                                                                          |
 | **_See also:_**       | [Language Reference - Closure](/lang-guide/chapters/types/basic_types/closure.md)                                                                                                                  |
 
 Simple example:
